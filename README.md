@@ -1,3 +1,5 @@
+![MuseAi](docs/header.png)
+
 # Muse Kill Switch Suite
 
 <img width="2560" height="1440" alt="fed-kill-switch-panic" src="https://github.com/user-attachments/assets/91a4acb7-891c-437d-b212-54184bb1b68b" />
