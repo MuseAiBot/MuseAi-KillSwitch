@@ -1,6 +1,8 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-KillSwitch&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-KillSwitch banner" />
 # MuseAi-KillSwitch
+
+![Kill Switch](assets/hero.svg)
 > Muse Kill Switch Suite - a defense-in-depth control plane for autonomous agents: external state, fail-closed guards, and budget tripwires.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
