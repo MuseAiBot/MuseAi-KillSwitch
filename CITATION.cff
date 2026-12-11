@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: MuseAi-KillSwitch
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Muse Kill Switch Suite - a defense-in-depth control plane for autonomous agents: external state, fail-closed guards, and budget tripwires."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-KillSwitch"
+url: "https://museaibot.github.io/MuseAi-KillSwitch/"
+license: MIT
+keywords:
+  - killswitch
+  - muse-ai
+  - museaibot
